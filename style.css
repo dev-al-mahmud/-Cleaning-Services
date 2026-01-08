@@ -9187,3 +9187,17 @@ nav.navbar.bootsnav.bg-dark ul.nav>li>a:hover {
         padding-bottom: 15px;
     }
 }
+.speaker-btn {
+    background-color: transparent;
+    border: none;
+    color: #333;
+    cursor: pointer;
+    font-size: 20px;
+    padding: 5px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+.speaker-btn:hover {
+    color: var(--color-primary);
+}
