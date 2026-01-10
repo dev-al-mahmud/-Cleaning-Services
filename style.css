@@ -9187,3 +9187,14 @@ nav.navbar.bootsnav.bg-dark ul.nav>li>a:hover {
         padding-bottom: 15px;
     }
 }
+
+/* Add a focus style for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
