@@ -1,0 +1,4 @@
+## 2026-01-13 - CSP Implementation Requires a Full Audit
+**Vulnerability:** Attempted to add a Content Security Policy (CSP) to the static site's index.html without a full audit of all scripts, styles, and resources.
+**Learning:** The initial CSP was flagged in code review as highly problematic. It was overly restrictive and relied on `'unsafe-inline'`, which largely defeats the purpose of the policy and can provide a false sense of security. A proper CSP implementation requires a thorough audit of all resources to avoid breaking site functionality. This is a significant effort that should not be undertaken as a small, quick fix.
+**Prevention:** For this repository, do not add a Content Security Policy without a specific mandate and time allocated for a full resource audit. Prioritize simpler, less risky security headers (like X-Frame-Options, X-Content-Type-Options, and Referrer-Policy) for incremental security enhancements.
