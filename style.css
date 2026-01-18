@@ -9187,3 +9187,33 @@ nav.navbar.bootsnav.bg-dark ul.nav>li>a:hover {
         padding-bottom: 15px;
     }
 }
+/* Accessibility: Skip to main content link */
+.skip-to-main {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.skip-to-main:focus {
+  clip: auto;
+  clip-path: none;
+  height: auto;
+  overflow: visible;
+  position: absolute;
+  white-space: normal;
+  width: auto;
+  z-index: 99999;
+  top: 10px;
+  left: 10px;
+  padding: 15px 25px;
+  background-color: #1239ac; /* --color-primary */
+  color: #ffffff; /* --white */
+  border: 2px solid #ffb400; /* --color-secondary */
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 5px;
+}
