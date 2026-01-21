@@ -1250,6 +1250,10 @@ button:focus {
     margin-left: 10px;
 }
 
+.top-bar-area .social a:hover {
+    opacity: 0.8;
+}
+
 .top-bar-area.inc-pad {
     padding: 15px 0;
 }
@@ -5173,6 +5177,10 @@ ul.achivement li .counter .timer {
 
 .team-style-one .social a {
     color: var(--white);
+}
+
+.team-style-one .social a:hover {
+    opacity: 0.8;
 }
 
 .team-style-one .social a.facebook {
