@@ -1,0 +1,3 @@
+## 2024-07-25 - Verification Gaps in Manual HTML Edits
+**Learning:** Visual verification (screenshots) is insufficient for catching non-visual errors, like HTML syntax mistakes, when editing static files directly. A simple typo (`<div class.="date">`) broke the page layout in a way that wasn't immediately obvious from the initial screenshot, but was caught during a code review.
+**Action:** For this project, any manual HTML change must be followed by not just a visual check, but also a careful re-reading of the changed code block to ensure syntactic correctness before submitting for review. This is especially important given the lack of an automated HTML linter in the project.
