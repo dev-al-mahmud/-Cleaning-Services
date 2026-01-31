@@ -1,5 +1,9 @@
 /* ----------------------------------
 
+NOTE: Google Fonts @import was removed for performance (eliminates render-blocking request chain).
+Fonts are now loaded in the HTML <head> using <link> tags and preconnect hints.
+For new pages, ensure standard font <link> tags are included in the HTML.
+
 Template Name: Cleanu - Cleaning Services Template
 Author: validtheme
 Description:
@@ -74,7 +78,6 @@ Sidebar heading:  20px 'Yantramanav', sans-serif
 
 */
 
-@import url('https://fonts.googleapis.com/css2?family=Yantramanav:wght@100;300;400;500;700;900&display=swap');
 /* Varialbes */
 
 :root {
