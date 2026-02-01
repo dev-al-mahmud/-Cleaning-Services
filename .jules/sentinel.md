@@ -1,0 +1,4 @@
+## 2025-05-14 - DOM XSS in Contact Form and CSP Grounding
+**Vulnerability:** Found a DOM XSS vulnerability in `assets/js/main.js` where the contact form's AJAX response was injected directly into the DOM using `.innerHTML`. Additionally, the site lacked a Content Security Policy (CSP).
+**Learning:** Legacy templates often use `.innerHTML` for simplicity in handling server messages, which is a high-risk pattern. Implementing a CSP for a pre-existing static site requires careful analysis of external assets (Google Fonts, YouTube) and handling of inline styles which are common in such templates.
+**Prevention:** Always use `.text()` or `textContent` for dynamic content that does not explicitly require HTML rendering. Implement a `default-src 'self'` CSP early and whitelist necessary external domains.
