@@ -17,6 +17,15 @@ Header:     36px 'Yantramanav', sans-serif
 Input, textarea:  16px 'Yantramanav', sans-serif
 Sidebar heading:  20px 'Yantramanav', sans-serif
 
+/**
+ * PERFORMANCE NOTE: The Google Font import was removed from this file to prevent render-blocking.
+ * Any new HTML pages must include the following in their <head>:
+ * <link rel="preconnect" href="https://fonts.googleapis.com">
+ * <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ * <link href="https://fonts.googleapis.com/css2?family=Yantramanav:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+ */
+
+
 >>> TABLE OF CONTENTS:
 =======================
         
@@ -74,8 +83,12 @@ Sidebar heading:  20px 'Yantramanav', sans-serif
 
 */
 
-@import url('https://fonts.googleapis.com/css2?family=Yantramanav:wght@100;300;400;500;700;900&display=swap');
 /* Varialbes */
+/*
+   Note: Google Font @import was removed from here to improve performance.
+   It is now included in the <head> of index.html with preconnect hints.
+   If you create new HTML pages, make sure to include the font links there as well.
+*/
 
 :root {
     --font-default: 'Yantramanav', sans-serif;
