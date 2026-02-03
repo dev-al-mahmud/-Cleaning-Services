@@ -405,7 +405,9 @@
                             comments: $('#comments').val()
                         },
                         function(data) {
-                            document.getElementById('message').innerHTML = data;
+                            // SECURITY: Using .text() instead of .innerHTML to prevent DOM XSS
+                            // when rendering server responses that might contain user-controlled input.
+                            $('#message').text(data);
                             $('#message').slideDown('slow');
                             $('.contact-form img.loader').fadeOut('slow', function() {
                                 $(this).remove()
