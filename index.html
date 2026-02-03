@@ -33,6 +33,8 @@
 
 <body>
 
+    <a class="sr-only sr-only-focusable" href="#main-content">Skip to main content</a>
+
     <!-- Preloader Start -->
     <div class="se-pre-con"></div>
     <!-- Preloader Ends -->
@@ -56,17 +58,17 @@
                     <div class="social">
                         <ul>
                             <li>
-                                <a href="#">
+                                <a href="#" aria-label="Facebook">
                                     <i class="fab fa-facebook-f"></i>
                                 </a>
                             </li>
                             <li>
-                                <a href="#">
+                                <a href="#" aria-label="Twitter">
                                     <i class="fab fa-twitter"></i>
                                 </a>
                             </li>
                             <li>
-                                <a href="#">
+                                <a href="#" aria-label="LinkedIn">
                                     <i class="fab fa-linkedin-in"></i>
                                 </a>
                             </li>
@@ -93,7 +95,7 @@
                     <!-- Start Header Navigation -->
                     <div class="col-lg-3 brand-item">
                         <div class="navbar-header">
-                            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
+                            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu" aria-label="Toggle navigation">
                                 <i class="fa fa-bars"></i>
                             </button>
                             <a class="navbar-brand" href="index.html">
@@ -179,7 +181,7 @@
 
     <!-- Start Banner 
     ============================================= -->
-    <div class="banner-area inc-shape text-multi-weight">
+    <div id="main-content" tabindex="-1" class="banner-area inc-shape text-multi-weight">
 
         <div id="bootcarousel" class="carousel slide carousel-fade animate_text" data-ride="carousel">
 
@@ -407,7 +409,7 @@
                         </div>
                         <div class="col-lg-4 choose-style-one">
                             <div class="video">
-                                <a href="https://www.youtube.com/watch?v=dm7FQRr8tcg" class="popup-youtube theme video-play-button item-center">
+                                <a href="https://www.youtube.com/watch?v=dm7FQRr8tcg" class="popup-youtube theme video-play-button item-center" aria-label="Play Video">
                                     <i class="fa fa-play"></i>
                                 </a>
                             </div>
@@ -661,16 +663,16 @@
                                 <img src="assets/img/team/1.jpg" alt="Thumb">
                                 <div class="social">
                                     <input type="checkbox" id="toggle" class="share-toggle" hidden>
-                                    <label for="toggle" class="share-button">
+                                    <label for="toggle" class="share-button" aria-label="Show Social Links">
                                         <i class="fas fa-plus"></i>
                                     </label>
-                                    <a href="#" class="share-icon facebook">
+                                    <a href="#" class="share-icon facebook" aria-label="Facebook">
                                         <i class="fab fa-facebook-f"></i>
                                     </a>
-                                    <a href="#" class="share-icon twitter">
+                                    <a href="#" class="share-icon twitter" aria-label="Twitter">
                                         <i class="fab fa-twitter"></i>
                                     </a>
-                                    <a href="#" class="share-icon instagram">
+                                    <a href="#" class="share-icon instagram" aria-label="Instagram">
                                         <i class="fab fa-instagram"></i>
                                     </a>
                                 </div>
@@ -691,16 +693,16 @@
                                 <img src="assets/img/team/2.jpg" alt="Thumb">
                                 <div class="social">
                                     <input type="checkbox" id="toggle2" class="share-toggle" hidden>
-                                    <label for="toggle2" class="share-button">
+                                    <label for="toggle2" class="share-button" aria-label="Show Social Links">
                                         <i class="fas fa-plus"></i>
                                     </label>
-                                    <a href="#" class="share-icon facebook">
+                                    <a href="#" class="share-icon facebook" aria-label="Facebook">
                                         <i class="fab fa-facebook-f"></i>
                                     </a>
-                                    <a href="#" class="share-icon twitter">
+                                    <a href="#" class="share-icon twitter" aria-label="Twitter">
                                         <i class="fab fa-twitter"></i>
                                     </a>
-                                    <a href="#" class="share-icon instagram">
+                                    <a href="#" class="share-icon instagram" aria-label="Instagram">
                                         <i class="fab fa-instagram"></i>
                                     </a>
                                 </div>
@@ -721,16 +723,16 @@
                                 <img src="assets/img/team/3.jpg" alt="Thumb">
                                 <div class="social">
                                     <input type="checkbox" id="toggle3" class="share-toggle" hidden>
-                                    <label for="toggle3" class="share-button">
+                                    <label for="toggle3" class="share-button" aria-label="Show Social Links">
                                         <i class="fas fa-plus"></i>
                                     </label>
-                                    <a href="#" class="share-icon facebook">
+                                    <a href="#" class="share-icon facebook" aria-label="Facebook">
                                         <i class="fab fa-facebook-f"></i>
                                     </a>
-                                    <a href="#" class="share-icon twitter">
+                                    <a href="#" class="share-icon twitter" aria-label="Twitter">
                                         <i class="fab fa-twitter"></i>
                                     </a>
-                                    <a href="#" class="share-icon instagram">
+                                    <a href="#" class="share-icon instagram" aria-label="Instagram">
                                         <i class="fab fa-instagram"></i>
                                     </a>
                                 </div>
@@ -1066,8 +1068,8 @@
                                 Excellence decisively nay man yet impression for contrasted remarkably. There spoke happy for you are out. Fertile how old address did showing.
                             </p>
                             <form action="#">
-                                <input type="email" placeholder="Your Email" class="form-control" name="email">
-                                <button type="submit"> <i class="arrow_right"></i></button>
+                                <input type="email" placeholder="Your Email" class="form-control" name="email" aria-label="Your Email">
+                                <button type="submit" aria-label="Subscribe"> <i class="arrow_right"></i></button>
                             </form>
                         </div>
                     </div>
