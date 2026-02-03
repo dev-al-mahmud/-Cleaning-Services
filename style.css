@@ -74,7 +74,10 @@ Sidebar heading:  20px 'Yantramanav', sans-serif
 
 */
 
-@import url('https://fonts.googleapis.com/css2?family=Yantramanav:wght@100;300;400;500;700;900&display=swap');
+/*
+    Google Fonts (Yantramanav) are loaded via HTML link tags in index.html for performance.
+    If you create new HTML pages, ensure you include the font links there as well.
+*/
 /* Varialbes */
 
 :root {
