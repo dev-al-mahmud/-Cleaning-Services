@@ -1,0 +1,3 @@
+## 2024-11-20 - Standard Accessibility Pattern for "Cleanu" Template
+**Learning:** The "Cleanu" template lacks standard accessibility features like skip-to-content links and proper form labeling. Using `sr-only` for hidden labels and `aria-label` for icon-only buttons/links is the expected pattern to maintain visual fidelity while ensuring screen reader support. Adding `tabindex="-1"` to the skip link target (e.g., `#main-content`) is necessary to ensure focus shifts correctly in all modern browsers.
+**Action:** Always include a skip-to-content link and descriptive labels (visible or `sr-only`) for all interactive elements and form inputs in this repository.
