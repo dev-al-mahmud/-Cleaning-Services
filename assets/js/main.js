@@ -405,7 +405,9 @@
                             comments: $('#comments').val()
                         },
                         function(data) {
-                            document.getElementById('message').innerHTML = data;
+                            // Mitigate DOM XSS: use .text() instead of .innerHTML to ensure
+                            // responses are rendered as plain text.
+                            $('#message').text(data);
                             $('#message').slideDown('slow');
                             $('.contact-form img.loader').fadeOut('slow', function() {
                                 $(this).remove()
