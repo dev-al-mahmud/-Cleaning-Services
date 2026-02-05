@@ -74,7 +74,7 @@ Sidebar heading:  20px 'Yantramanav', sans-serif
 
 */
 
-@import url('https://fonts.googleapis.com/css2?family=Yantramanav:wght@100;300;400;500;700;900&display=swap');
+/* [PERFORMANCE] Fonts moved to HTML for faster discovery. Ensure you include font links in all new HTML pages. */
 /* Varialbes */
 
 :root {
