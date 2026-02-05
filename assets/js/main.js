@@ -405,7 +405,7 @@
                             comments: $('#comments').val()
                         },
                         function(data) {
-                            document.getElementById('message').innerHTML = data;
+                            $('#message').text(data);
                             $('#message').slideDown('slow');
                             $('.contact-form img.loader').fadeOut('slow', function() {
                                 $(this).remove()
